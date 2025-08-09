@@ -2,7 +2,7 @@
 
 ## Overview
 
-This is a modern web application for an elite gaming tournament featuring multiple esports games including FC25, eFootball, Clash Royale, PUBG, and Free Fire. The application serves as a tournament registration and information platform with a total prize pool of $50,000. Built with a full-stack architecture using React frontend and Express backend, it provides a comprehensive solution for tournament management and participant registration.
+This is a modern web application for an elite gaming tournament featuring multiple esports games including FC25, eFootball, Clash Royale, PUBG, and Free Fire. The application serves as a tournament registration and information platform with a total prize pool of $50,000. Built as a frontend-only React application optimized for easy Vercel deployment, it provides a streamlined tournament landing page with Google Forms integration for registration.
 
 ## User Preferences
 
